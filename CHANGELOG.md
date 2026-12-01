@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.16
+
+- **Fresh dungeon numbers:** the key levels and output top players reach in each dungeon, read again from Warcraft Logs.
+
 ## 1.6.15
 
 - **Ready for 12.1.7:** marked as up to date for patch 12.1.7, so it loads without the out of date warning when the patch goes live.
