@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.19
+
+- **12.1.5 dropped:** patch 12.1.7 is live, so the addon no longer lists 12.1.5 as a supported version.
+
 ## 1.6.18
 
 - **Fresh dungeon numbers:** the key levels and output top players reach in each dungeon, read again from Warcraft Logs.
